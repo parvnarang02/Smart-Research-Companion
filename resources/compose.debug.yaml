@@ -1,0 +1,12 @@
+services:
+  ragchatbotmain:
+    image: ragchatbotmain
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    command: >
+      sh -c "pip install debugpy -t /tmp &&
+             python -m debugpy --wait-for-client --listen 0.0.0.0:5678 src/chat_ui.py"
+    ports:
+      - "5678:5678"
+      - "8501:8501"

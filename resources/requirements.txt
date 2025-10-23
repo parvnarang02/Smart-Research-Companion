@@ -1,0 +1,10 @@
+streamlit
+langchain>=0.2.11
+langchain-community>=0.2.11
+langchain-aws>=0.2.6
+faiss-cpu
+pypdf
+bs4
+boto3
+strands-agents>=1.0.0
+strands-agents-tools>=0.2.0

@@ -1,0 +1,6 @@
+services:
+  ragchatbotmain:
+    image: ragchatbotmain
+    build:
+      context: .
+      dockerfile: ./Dockerfile
